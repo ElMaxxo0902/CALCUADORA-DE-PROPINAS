@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Calculadora de Propinas</string>
+    <string name="base_price_label">Precio base</string>
+    <string name="base_price_hint">0.00</string>
+    <string name="tip_percent_default">Propina: 15%</string>
+    <string name="tip_percent_label">Propina: %1$d%%</string>
+    <string name="currency_label">Divisa</string>
+    <string name="split_label">Dividir entre</string>
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+    <string name="one">1</string>
+    <string name="tip_amount_placeholder">Propina: $0.00</string>
+    <string name="grand_total_placeholder">Total: $0.00</string>
+    <string name="per_person_placeholder">Por persona: $0.00</string>
+    <string name="tip_amount_label">Propina: %1$s</string>
+    <string name="grand_total_label">Total: %1$s</string>
+    <string name="per_person_label">Por persona: %1$s</string>
+</resources>
